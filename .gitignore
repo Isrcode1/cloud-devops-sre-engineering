@@ -1,0 +1,6 @@
+awscliv2.zip
+aws/
+git-lab/
+*.env
+.venv/
+__pycache__/
