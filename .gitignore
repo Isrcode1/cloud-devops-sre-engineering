@@ -4,3 +4,5 @@ git-lab/
 *.env
 .venv/
 __pycache__/
+python-automation/reports/
+python-automation/reports/
